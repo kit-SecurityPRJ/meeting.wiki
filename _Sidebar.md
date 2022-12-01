@@ -29,5 +29,11 @@
         </ul>
       </details>
     </ul>
-  </derails>
+  </details>
+  <li>その他</li>
+  <ul>
+    <li>
+    <a href=></a>
+    </li>
+  </ul>
 </ul>
