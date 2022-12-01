@@ -6,17 +6,15 @@
   <ul>
     <li>2022年</li>
     <ul>
-      <li>
-        <details>
-          <summary>10月</summary>
-            <li>
-              <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2022%E5%B9%B410%E6%9C%8826%E6%97%A5-%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG">26日</a>
-            </li>
-            <li>
-              <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2022%E5%B9%B410%E6%9C%8829%E6%97%A5-%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG">29日</a>
-            </li>
-        </details>
-      </li>
+      <details>
+        <summary>10月</summary>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2022%E5%B9%B410%E6%9C%8826%E6%97%A5-%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG">26日</a>
+        </li>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2022%E5%B9%B410%E6%9C%8829%E6%97%A5-%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG">29日</a>
+        </li>
+      </details>
     </ul>
   </ul>
 </ul>
