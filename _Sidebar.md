@@ -39,7 +39,7 @@
   <li>その他</li>
   <ul>
     <li>
-    <a href=></a>
+    <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/%E3%82%B7%E3%83%8B%E3%82%A2LT2022%E3%81%AE%E5%8F%8D%E7%9C%81%E7%82%B9">シニアLT2022の反省点</a>
     </li>
   </ul>
 </ul>
