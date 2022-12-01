@@ -1,4 +1,4 @@
-<li><a src="https://github.com/kit-SecurityPRJ/meeting/wiki">Home</a></li>
+<li><a href="https://github.com/kit-SecurityPRJ/meeting/wiki">Home</a></li>
 * 運営メンバーMTG
   * 2022年
     * <details><summary>10月</summary>
