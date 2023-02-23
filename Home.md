@@ -1,1 +1,1 @@
-Welcome to the meeting wiki!
+運営メンバーのMTG議事録をまとめています
