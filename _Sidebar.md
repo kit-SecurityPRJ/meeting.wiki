@@ -47,6 +47,19 @@
       </details>
     </ul>
   </details>
+　　　　<details>
+    <summary>2023年</summary>
+    <ul>
+      <details>
+        <summary>2月</summary>
+        <ul>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B42%E6%9C%8816%E6%97%A5-%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG">16日</a>
+        </li>
+        </ul>
+      </details>
+    </ul>
+  </details>
   <li>その他</li>
   <details>
     <summary>2022年</summary>
