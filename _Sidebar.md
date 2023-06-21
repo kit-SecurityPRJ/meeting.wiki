@@ -73,6 +73,26 @@
         <li>
           <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8819%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">19日</a>
         </li>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8826%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">26日</a>
+        </li>
+        </ul>
+      </details>
+      <details>
+        <summary>5月</summary>
+        <ul>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8810%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">10日</a>
+        </li>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8817%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">17日</a>
+        </li>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8824%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">24日</a>
+        </li>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8831%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">31日</a>
+        </li>
         </ul>
       </details>
     </ul>
