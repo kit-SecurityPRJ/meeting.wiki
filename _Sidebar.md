@@ -5,6 +5,9 @@
   <li>
     <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/%E9%81%8B%E5%96%B6%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BCMTG-%E8%AD%B0%E4%BA%8B%E9%8C%B2%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">議事録テンプレート</a>
   </li>
+  <li>
+    <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">活動内容テンプレート</a>
+  </li>
   <li>運営メンバーMTG</li>
   <details open>
     <summary>2022年</summary>
