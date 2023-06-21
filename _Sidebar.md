@@ -60,6 +60,20 @@
       </details>
     </ul>
   </details>
+<li>活動内容</li>
+  <details open>
+    <summary>2023年</summary>
+    <ul>
+      <details>
+        <summary>4月</summary>
+        <ul>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8812%E6%97%A5(%E6%B0%B4)-%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9">14日</a>
+        </li>
+        </ul>
+      </details>
+    </ul>
+  </details>
   <li>その他</li>
   <details open>
     <summary>2022年</summary>
