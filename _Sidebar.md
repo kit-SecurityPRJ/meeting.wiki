@@ -134,6 +134,21 @@
       <li>
         <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8813%E6%97%A5(%E6%9C%A8)-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E9%98%B2%E7%8A%AF%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E9%96%8B%E5%A7%8B">サイバー防犯ボランティア募集</a>
       </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8823%E6%97%A5(%E6%97%A5)-%E6%98%A5%E5%AD%A3%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9">春季オープンキャンパス</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8812%E6%97%A5(%E9%87%91)-%E5%B7%A5%E5%A4%A7%E7%A5%AD%E5%B1%8B%E5%86%85%E4%BC%81%E7%94%BB%E8%AA%AC%E6%98%8E%E4%BC%9A">工大祭屋内企画説明会</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8818%E6%97%A5(%E6%9C%A8)-%E5%B7%A5%E5%A4%A7%E7%A5%AD%E5%B1%8B%E5%86%85%E4%BC%81%E7%94%BB%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B">工大祭屋内企画打ち合わせ</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%881%E6%97%A5(%E6%9C%88)-%E5%B7%A5%E5%A4%A7%E7%A5%AD%E5%B1%8B%E5%86%85%E4%BC%81%E7%94%BB%E5%BF%9C%E5%8B%9F">工大祭屋内企画応募</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8827%E6%97%A5(%E5%9C%9F)-e%E3%83%A1%E3%83%83%E3%82%BB%E9%87%91%E6%B2%A2%E3%81%A7%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E5%87%BA%E5%B1%95">eメッセ金沢でのゲーム出展</a>
+      </li>
     </ul>
   </details>
 </ul>
