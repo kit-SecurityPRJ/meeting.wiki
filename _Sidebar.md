@@ -50,7 +50,7 @@
       </details>
     </ul>
   </details>
-　　　　<details open>
+　<details open>
     <summary>2023年</summary>
     <ul>
       <details>
@@ -113,7 +113,8 @@
         </ul>
       </details>
     </ul>
-  <li>その他</li>
+  </details>
+<li>その他</li>
   <details close>
     <summary>2022年</summary>
     <ul>
