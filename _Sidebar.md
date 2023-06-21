@@ -9,7 +9,7 @@
     <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/%E6%B4%BB%E5%8B%95%E5%86%85%E5%AE%B9%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88">活動内容テンプレート</a>
   </li>
   <li>運営メンバーMTG</li>
-  <details open>
+  <details close>
     <summary>2022年</summary>
     <ul>
       <details>
@@ -114,7 +114,7 @@
       </details>
     </ul>
   <li>その他</li>
-  <details open>
+  <details close>
     <summary>2022年</summary>
     <ul>
       <li>
