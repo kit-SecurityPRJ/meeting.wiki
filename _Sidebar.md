@@ -131,6 +131,9 @@
       <li>
         <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8812%E6%97%A5(%E6%B0%B4)-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BA%A4%E6%B5%81%E4%BC%9A%E7%99%BA%E8%B6%B3">プロジェクト交流会発足</a>
       </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8813%E6%97%A5(%E6%9C%A8)-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E9%98%B2%E7%8A%AF%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%8B%9F%E9%9B%86%E9%96%8B%E5%A7%8B">サイバー防犯ボランティア募集</a>
+      </li>
     </ul>
   </details>
 </ul>
