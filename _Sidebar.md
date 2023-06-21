@@ -149,6 +149,15 @@
       <li>
         <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8827%E6%97%A5(%E5%9C%9F)-e%E3%83%A1%E3%83%83%E3%82%BB%E9%87%91%E6%B2%A2%E3%81%A7%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0%E5%87%BA%E5%B1%95">eメッセ金沢でのゲーム出展</a>
       </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B45%E6%9C%8831%E6%97%A5(%E6%B0%B4)-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E9%98%B2%E7%8A%AF%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E5%A7%94%E5%98%B1%E7%8A%B6%E4%BA%A4%E4%BB%98%E5%BC%8F">サイバー防犯ボランティア委嘱状交付式</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B46%E6%9C%8814%E6%97%A5(%E6%B0%B4)-%E3%82%AA%E3%83%8A%E3%83%BC%E3%82%BA%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AE%E7%94%B3%E8%AB%8B">オナーズプログラムの申請</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B46%E6%9C%881%E6%97%A5(%E6%9C%A8)-%E4%B8%89%E9%A6%AC%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%A7%E3%81%AE%E5%87%BA%E5%89%8D%E6%8E%88%E6%A5%AD">三馬小学校での出前授業</a>
+      </li>
     </ul>
   </details>
 </ul>
