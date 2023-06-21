@@ -121,5 +121,14 @@
         <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/%E3%82%B7%E3%83%8B%E3%82%A2LT2022%E3%81%AE%E5%8F%8D%E7%9C%81%E7%82%B9">シニアLT2022の反省点</a>
       </li>
     </ul>
+    <summary>2023年</summary>
+    <ul>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8811%E6%97%A5(%E7%81%AB)-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E5%90%88%E5%90%8C%E8%AA%AC%E6%98%8E%E4%BC%9A">プロジェクト合同説明会</a>
+      </li>
+      <li>
+        <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B44%E6%9C%8812%E6%97%A5(%E6%B0%B4)-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BA%A4%E6%B5%81%E4%BC%9A%E7%99%BA%E8%B6%B3">プロジェクト交流会発足</a>
+      </li>
+    </ul>
   </details>
 </ul>
