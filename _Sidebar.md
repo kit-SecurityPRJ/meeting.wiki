@@ -190,5 +190,13 @@
         </li>
         </ul>
       </details>
+      <details>
+        <summary>プロジェクト予算</summary>
+        <ul>
+        <li>
+          <a href="https://github.com/kit-SecurityPRJ/meeting/wiki/2023%E5%B9%B46%E6%9C%8828%E6%97%A5(%E6%B0%B4)-%E5%AD%A6%E7%A7%91%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BA%88%E7%AE%97">学科プロジェクト予算</a>
+        </li>
+        </ul>
+      </details>
     </ul>
   </details>
